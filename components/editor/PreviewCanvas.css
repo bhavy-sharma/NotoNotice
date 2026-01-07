@@ -25,9 +25,9 @@
 
 /* Header */
 .header-row {
-  display: flex;
+  /* display: flex; */
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: flex-center;
   margin-bottom: 24px;
 }
 
